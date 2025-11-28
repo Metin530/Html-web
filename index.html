@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Cards və Counter</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+   
+    .counter-container {
+      display: flex;
+      flex-direction: column; 
+      align-items: center;
+      gap: 20px;
+      background-color: #f8f9fa;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: fit-content;
+      margin: 20px auto;
+    }
+
+    #counter {
+      font-size: 48px;
+      font-weight: bold;
+      text-align: center;
+      display: block;
+      color: #333;
+    }
+
+    .counter-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .counter-buttons button {
+      width: 100px;
+      height: 50px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container my-5">
+  <h2 class="mb-4 text-center">Task 1: Company Cards</h2>
+  <div id="cards-container" class="row g-3">
+
+  </div>
+</div>
+
+
+<div class="container my-5">
+  <h2 class="mb-4 text-center">Task 2: Counter</h2>
+  <div class="counter-container">
+    <span id="counter">0</span>
+    <div class="counter-buttons">
+      <button id="increase" class="btn btn-success">Artır</button>
+      <button id="decrease" class="btn btn-danger">Azalt</button>
+      <button id="reset" class="btn btn-secondary">Sıfırla</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="task1.js"></script>
+<script src="task2.js"></script>
+</body>
+</html>
